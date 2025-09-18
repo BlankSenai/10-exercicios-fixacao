@@ -1,0 +1,4 @@
+Questão 1: Implemente a classe Funcionario com método calcularSalario(). Subclasses Assalariado e Horistadevem sobrescrever esse método. Explique como a sobrescrita adapta o comportamento.
+
+Explicação:
+A sobrescrita permite que cada subclasse implemente `calcularSalario()` de acordo com sua lógica específica: `Assalariado` retorna o salário fixo mensal, enquanto `Horista` calcula baseado em horas × valor/hora. O polimorfismo garante que, ao chamar o método em um objeto `Funcionario`, a implementação correta seja executada automaticamente, adaptando o comportamento sem alterar o código cliente.

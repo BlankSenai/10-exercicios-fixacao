@@ -1,0 +1,4 @@
+Questão 2: Modele uma classe Empresa que possua Funcionarios como agregação. Mostre que os objetos Funcionariocontinuam existindo mesmo sem a Empresa.
+
+Explicação:
+Na agregação, a `Empresa` mantém referências a `Funcionario` criados fora dela. Os funcionários não têm seu ciclo de vida dependente da empresa: se a `Empresa` for destruída ou perder a referência, os objetos `Funcionario` ainda existem e podem ser associados a outra empresa ou permanecer independentes. No código, `Empresa` recebe/adiciona instâncias externas via `adicionarFuncionario`, evidenciando essa relação fraca (tem-um sem propriedade forte).

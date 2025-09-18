@@ -1,0 +1,4 @@
+Questão 2: Modele uma hierarquia de veículos (Veiculo, Carro, Moto). Cada subclasse deve sobrescrever um método mover(). Mostre como a herança ajuda na organização.
+
+Explicação:
+Com herança, `Carro` e `Moto` compartilham a base comum em `Veiculo` (marca, modelo e a assinatura do método abstrato `mover()`), enquanto cada subclasse fornece sua própria implementação. Isso padroniza a interface, evita duplicações e permite polimorfismo: podemos tratar diferentes veículos de forma uniforme e ainda assim obter comportamentos específicos ao chamar `mover()`.

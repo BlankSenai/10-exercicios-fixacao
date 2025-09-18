@@ -1,0 +1,4 @@
+Questão 1: Crie uma classe Pessoa com atributos nome e idade. Crie subclasses Aluno (com atributo matricula) e Professor (com atributo disciplina). Faça métodos para exibir os dados. Explique como a herança evitou duplicação de código.
+
+Explicação: 
+Ao usar herança, os atributos e comportamentos comuns (nome, idade e o método exibirDados) ficam concentrados em `Pessoa`. Assim, `Aluno` e `Professor` reaproveitam esse código por meio de `extends`, precisando implementar apenas o que é específico (matricula e disciplina). Isso elimina a necessidade de duplicar as mesmas propriedades e a lógica de exibição em cada classe, facilitando manutenção e reduzindo erros.

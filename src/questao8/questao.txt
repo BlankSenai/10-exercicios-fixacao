@@ -1,0 +1,4 @@
+Questão 2: Crie uma classe Mensagem com métodos enviar(String texto), enviar(String texto, String destinatario) e enviar(String texto, List<String> destinatarios). Explique a utilidade prática da sobrecarga.
+
+Explicação:
+A sobrecarga oferece flexibilidade na API: um método `enviar` para casos simples (só texto), outro para destinatário único e outro para múltiplos destinatários. Isso evita criar métodos com nomes diferentes (`enviarSimples`, `enviarParaUm`, `enviarParaVarios`) e permite ao desenvolvedor escolher a versão mais adequada sem memorizar nomes distintos, melhorando a experiência de uso.

@@ -1,0 +1,4 @@
+Questão 2: Modele uma classe Animal com método emitirSom(). Subclasses Cachorro, Gato e Passaro devem sobrescrever esse método. Mostre a importância da sobrescrita para comportamentos distintos.
+
+Explicação:
+A sobrescrita permite que cada animal tenha seu som característico: `Cachorro` emite "Au au!", `Gato` emite "Miau!" e `Passaro` emite "Piu piu!". Isso demonstra como a sobrescrita adapta comportamentos específicos mantendo a mesma interface (`emitirSom()`), permitindo polimorfismo e eliminando a necessidade de condicionais para identificar o tipo de animal antes de chamar o método.

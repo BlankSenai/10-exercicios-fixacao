@@ -1,0 +1,4 @@
+Questão 1: Implemente uma hierarquia Forma (Quadrado, Círculo, Triângulo) com método calcularArea(). Use polimorfismo para tratar todos os objetos como Forma. Explique como isso reduz o acoplamento.
+
+Explicação:
+O polimorfismo permite manipular `Quadrado`, `Círculo` e `Triângulo` via o tipo abstrato `Forma`, chamando `calcularArea()` sem conhecer a classe concreta. Assim, a lógica que consome formas não depende de `if/else` por tipo nem de detalhes internos das subclasses, reduzindo acoplamento e facilitando extensão: novas formas podem ser adicionadas sem alterar o código cliente.

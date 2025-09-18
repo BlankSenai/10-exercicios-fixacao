@@ -1,0 +1,4 @@
+Questão 1: Na classe Calculadora, implemente métodos multiplicar sobrecarregados para inteiros, doubles e três parâmetros. Explique como a sobrecarga melhora a usabilidade.
+
+Explicação:
+A sobrecarga permite usar o mesmo nome (`multiplicar`) para diferentes assinaturas, tornando a API mais intuitiva e evitando nomes redundantes. O compilador escolhe automaticamente o método apropriado com base nos tipos/quantidade de argumentos, simplificando o uso e reduzindo erros de conversão manual.

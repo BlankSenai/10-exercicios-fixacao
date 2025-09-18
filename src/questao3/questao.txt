@@ -1,0 +1,4 @@
+Questão 1: Crie uma classe Casa que contenha Porta, Janela e Telhado (composição). Explique por que a composição é adequada nesse caso.
+
+Explicação:
+A composição é adequada porque a casa é formada por partes (porta, janela, telhado) que são propriedade do todo e têm seu ciclo de vida atrelado a ele. No nosso modelo, `Casa` instancia internamente e mantém referências finais para essas partes, reforçando composição forte. Isso reduz acoplamento, favorece reutilização e reflete a relação "tem-um" do mundo real melhor do que herança entre esses tipos.

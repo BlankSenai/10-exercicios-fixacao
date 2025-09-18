@@ -1,0 +1,4 @@
+Questão 2: Crie uma hierarquia Instrumento (Violao, Bateria, Piano) com método tocar(). Demonstre polimorfismo em ação ao percorrer uma lista de instrumentos.
+
+Explicação:
+O polimorfismo permite tratar todos os instrumentos pelo tipo base `Instrumento` e chamar `tocar()` sem conhecer a classe concreta. Ao percorrer uma lista de `Instrumento`, cada objeto (`Violao`, `Bateria`, `Piano`) executa sua própria implementação, eliminando condicionais por tipo e deixando o código cliente desacoplado e extensível a novos instrumentos.
